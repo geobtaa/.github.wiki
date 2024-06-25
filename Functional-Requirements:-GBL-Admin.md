@@ -52,19 +52,34 @@
 
 ## Batch Import and Export
 
-### 7. Batch record mport
+### 7. Batch CSV record import
 - **Requirement ID**: admin-07
 - **Description**: Curators can import records in bulk using a templated CSV format.
 - **Acceptance Criteria**:
   - The system validates the format and content of the CSV file before import.
   - Provides a report on the success/failure of record imports.
 
-### 8. Batch record export
+### 8. Batch CSV record export
 - **Requirement ID**: admin-08
 - **Description**: Enable curators to export records in a templated CSV format.
 - **Acceptance Criteria**:
   - Exported CSV files must match the specified template format.
   - Curators can select which records to export based on search results or filters.
+
+### 14. Batch JSON record import
+- **Requirement ID**: admin-14
+- **Description**: Converts metadata entered via CSV or form interface into OGM Aardvark JSONs 
+- **Acceptance Criteria**:
+  - CSV headers and form field aliases convert to the proper field URI
+  - Default values for certain fields are automatically generated, including `Date created`, `Modified`, `Metadata Version`
+  - Calculated values for certain fields are automatically generated based on other fields, including `Index Year`, `Centroid`, `Geometetry`
+  - The resulting JSON passes validation checks for the OGM Aardvark schema
+
+### 15. Import JSON record export
+- **Requirement ID**: admin-15
+- **Description**: Accepts upload of OGM Aardvark JSONs
+- **Acceptance Criteria**:
+  - The imported JSONs result in valid records in the database
 
 
 ## Record Management
@@ -79,7 +94,7 @@
   - Curators can publish and unpublish items to the BTAA Geoportal
   - Curators can delete records
 
-### 10. Multiple links
+### 10. Access Links
 - **Requirement ID**: admin-10
 - **Description**: Restricted insitutional access and multiple download links
 - **Acceptance Criteria**:
@@ -105,6 +120,18 @@
 - **Acceptance Criteria**:
   - Curators can manually upload an image for thumbnail
   - Curators can harvest one or more thumbnails from externally hosted sources.
+
+## Transformations
+
+### 13. Transform database records into OGM Aardvark JSON
+- **Requirement ID**: admin-13
+- **Description**: Converts metadata entered via CSV or form interface into OGM Aardvark JSONs 
+- **Acceptance Criteria**:
+  - CSV headers and form field aliases convert to the proper field URI
+  - Default values for certain fields are automatically generated, including `Date created`, `Modified`, `Metadata Version`
+  - Calculated values for certain fields are automatically generated based on other fields, including `Index Year`, `Centroid`, `Geometetry`
+  - The resulting JSON passes validation checks for the OGM Aardvark schema
+
 
 
 
