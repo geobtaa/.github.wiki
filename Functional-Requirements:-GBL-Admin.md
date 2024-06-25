@@ -32,8 +32,17 @@
 - **Facets Include**:
   - Date Created, Publication State, Date Accessioned, Resource Class, Provider, Accrual Method, Public/Restricted, Member Of, Resource Type, Georeferenced.
 
-### 5. Advanced search
+### 5. Map search
 - **Requirement ID**: admin-05
+- **Description**: An map interface that allows users to define a geographic extent for their search
+- **Acceptance Criteria**:
+  - Users can pan and zoom a map to redefine a geographic extent
+  - The bounding box is visible when the user hovers over an item in the result list
+  - The map displays centerpoints of each item's bounding box in 
+  - The centerpoint of an item's bounding box is a clickable point that directs the user to the item page
+
+### 6. Advanced search
+- **Requirement ID**: admin-06
 - **Description**: An advanced search form that allows curators to perform complex queries.
 - **Acceptance Criteria**:
   - Users can construct queries using multiple fields
@@ -43,15 +52,15 @@
 
 ## Batch Import and Export
 
-### 6. Batch record mport
-- **Requirement ID**: admin-06
+### 7. Batch record mport
+- **Requirement ID**: admin-07
 - **Description**: Curators can import records in bulk using a templated CSV format.
 - **Acceptance Criteria**:
   - The system validates the format and content of the CSV file before import.
   - Provides a report on the success/failure of record imports.
 
-### 7. Batch record export
-- **Requirement ID**: admin-07
+### 8. Batch record export
+- **Requirement ID**: admin-08
 - **Description**: Enable curators to export records in a templated CSV format.
 - **Acceptance Criteria**:
   - Exported CSV files must match the specified template format.
@@ -59,13 +68,6 @@
 
 
 ## Record Management
-
-### 8. Manual record creation
-- **Requirement ID**: admin-08
-- **Description**: Curators can use a form-based interface to create a new record.
-- **Acceptance Criteria**:
-  - Curators can create and save records with minimum required values
-  - Dropdown values are available for selected fields with controlled vocabularies: `Resource Class`, `Access Rights`, `Theme`, `Reference URIs`
 
 ### 9. Manual record management
 - **Requirement ID**: admin-09
@@ -102,7 +104,7 @@
 - **Description**: Function to process image files for thumbnail display 
 - **Acceptance Criteria**:
   - Curators can manually upload an image for thumbnail
-  - Curatos can harvest one or more thumbnails from externally hosted sources.
+  - Curators can harvest one or more thumbnails from externally hosted sources.
 
 
 
