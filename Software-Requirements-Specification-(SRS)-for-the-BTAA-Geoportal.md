@@ -61,16 +61,22 @@ The BTAA Geoportal is built with [GeoBlacklight](https://geoblacklight.org) soft
 
 Users can discover resources in the BTAA Geoportal using a variety of search methods:
 
-- **Text Search**: Allows users to enter keywords related to their research interests.
-- **Faceted Filters**: Users can refine search results using multiple facets, including:
-  - **Place**: Filters resources by cataloguer-assigned place names.
-  - **Resource Class and Type**: Allows filtering by resource categories and types, such as Datasets, Maps, or Imagery.
-  - **Year and Time Period**: Users can specify date ranges or select pre-defined historical periods.
-  - **Language and Creator**: Filters by the language of the resource and the creator or responsible organization.
-  - **Provider and Access**: Distinguishes between public and restricted access resources, filtering further by subscribing institutions.
-  - **Georeferenced Resources**: Indicates if a resource has a georeferenced version available, including those processed through the AllMaps plugin.
+1. **Text Search**: Allows users to enter keywords related to their research interests.
+2. **Faceted Filters**: Users can refine search results using multiple facets, including:
+	* Place: a text filter for place names that were assigned to the resource by a cataloguer
+	* Resource Class: allows users to filter by only Datasets, Maps, Web Services, Imagery, Websites, Collections, or Other.
+	* Resource Type: a further refinement that describes geometry type for datasets and cartographic genres for maps
+	* Year: a widget that a user can limit years by typing in a start and/or end date
+	* Time Period: an aggregated grouping of dates by century, half-century, decade, or half-decade
+	* Language: the language(s) of the map or dataset
+	* Creator: a person or organization that directly developed the resource. For maps, in may include the surveyor, cartographer, and lithographer. For geospatial data, it can include names of specific individuals or agencies.
+	* Provider: The source, host, or distributor of the resource
+	* Public/Restricted: Public records can be accessed by anyone. Restricted records require an institutional login or authentication protocal to access.
+	* Institutional Access: This facet filters the restricted records by which institutions subscribe and provide access.
+	* Georeferenced: To indicate whether or not a scanned map or other imagery has a georeferenced version.
+	* Georeferenced via Allmaps Plugin:  To filter all of the maps hosted via a IIIF manifest with a count of how many have been georeferenced with an external service, [AllMaps](https://allmaps.org).
 
-Each facet is designed to optimize user experience by making data discovery as intuitive and efficient as possible.
+3. **Map**: Users can browse or refine their search by defining a geographic extent using a map interface.
 
 #### Item Pages
 
