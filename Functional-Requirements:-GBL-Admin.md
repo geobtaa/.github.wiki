@@ -66,26 +66,23 @@
   - Exported CSV files must match the specified template format.
   - Curators can select which records to export based on search results or filters.
 
-### 14. Batch JSON record import
-- **Requirement ID**: admin-14
-- **Description**: Converts metadata entered via CSV or form interface into OGM Aardvark JSONs 
-- **Acceptance Criteria**:
-  - CSV headers and form field aliases convert to the proper field URI
-  - Default values for certain fields are automatically generated, including `Date created`, `Modified`, `Metadata Version`
-  - Calculated values for certain fields are automatically generated based on other fields, including `Index Year`, `Centroid`, `Geometetry`
-  - The resulting JSON passes validation checks for the OGM Aardvark schema
-
-### 15. Import JSON record export
-- **Requirement ID**: admin-15
-- **Description**: Accepts upload of OGM Aardvark JSONs
+### 9. Batch JSON record import
+- **Requirement ID**: admin-09
+- **Description**: Curator uploads individual JSONs in the OGM Aardvark schema to the database
 - **Acceptance Criteria**:
   - The imported JSONs result in valid records in the database
+
+### 10. Batch JSON record export
+- **Requirement ID**: admin-10
+- **Description**: Curator exports database records as OGM Aardvark JSONs
+- **Acceptance Criteria**:
+  - The exported JSONs are valid, individual OGM Aardvark schema files
 
 
 ## Record Management
 
-### 9. Manual record management
-- **Requirement ID**: admin-09
+### 11. Manual record management
+- **Requirement ID**: admin-11
 - **Description**: Curators can use a form-based interface to create, update, publish, and delete a record.
 - **Acceptance Criteria**:
   - Curators can create and save records with minimum required values
@@ -94,8 +91,8 @@
   - Curators can publish and unpublish items to the BTAA Geoportal
   - Curators can delete records
 
-### 10. Access Links
-- **Requirement ID**: admin-10
+### 12. Access Links
+- **Requirement ID**: admin-12
 - **Description**: Restricted insitutional access and multiple download links
 - **Acceptance Criteria**:
   - Curators can manually attach multiple links for restricted institutional access links
@@ -106,31 +103,51 @@
 
 ## Asset management
 
-### 11. Manual upload of assets
-- **Requirement ID**: admin-11
+### 13. Manual upload of assets
+- **Requirement ID**: admin-13
 - **Description**: Interface for uploading objects and attaching them to metadata record
 - **Acceptance Criteria**:
   - Curators can manually upload and attach a dataset or image file for public download
   - Curatos can manually upload and attach a text file for supplemental metadata views
   - Curators can manually upload and attach a PM Tile for data previews
 
-### 12. Image derivatives
-- **Requirement ID**: admin-12
+### 14. Image derivatives
+- **Requirement ID**: admin-14
 - **Description**: Function to process image files for thumbnail display 
 - **Acceptance Criteria**:
   - Curators can manually upload an image for thumbnail
   - Curators can harvest one or more thumbnails from externally hosted sources.
 
-## Transformations
+## Field Transformations
 
-### 13. Transform database records into OGM Aardvark JSON
-- **Requirement ID**: admin-13
+### 15. Transform database records into OGM Aardvark JSON
+- **Requirement ID**: admin-15
 - **Description**: Converts metadata entered via CSV or form interface into OGM Aardvark JSONs 
 - **Acceptance Criteria**:
   - CSV headers and form field aliases convert to the proper field URI
   - Default values for certain fields are automatically generated, including `Date created`, `Modified`, `Metadata Version`
   - Calculated values for certain fields are automatically generated based on other fields, including `Index Year`, `Centroid`, `Geometetry`
+  - The values for certain fields are adjusted to match schema requirements. Affected fields include: `Bounding Box` (reorder coordinates), `Date Range` (change to Solr format), 
+  - The key:value pairs for the References field are matched and grouped as a serialized JSON
   - The resulting JSON passes validation checks for the OGM Aardvark schema
+
+## Tool Management
+
+### 16. Add, edit, and remove fields
+- **Requirement ID**: admin-16
+- **Description**: Curators may need to update the metadata schema
+- **Acceptance Criteria**:
+   - Curator can add, edit, or remove any field from the database 
+
+### 17. Update the record interface
+- **Requirement ID**: admin-17
+- **Description**: Curators may need to adjust the layout and content of the record editing view
+- **Acceptance Criteria**:
+   - Curator can add, edit, or remove any field from the form
+   - Curator can rearrange the order of the fields
+   - Curator can change the headings and groups of the fields 
+
+
 
 
 
