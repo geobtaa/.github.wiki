@@ -67,9 +67,45 @@
   - Curators can create and save records with minimum required values
   - Dropdown values are available for selected fields with controlled vocabularies: `Resource Class`, `Access Rights`, `Theme`, `Reference URIs`
 
+### 9. Manual record management
+- **Requirement ID**: admin-09
+- **Description**: Curators can use a form-based interface to create, update, publish, and delete a record.
+- **Acceptance Criteria**:
+  - Curators can create and save records with minimum required values
+  - Dropdown values are available for selected fields with controlled vocabularies: `Resource Class`, `Access Rights`, `Theme`, `Reference URIs`
+  - Curators can update values for existing records
+  - Curators can publish and unpublish items to the BTAA Geoportal
+  - Curators can delete records
+
+### 10. Multiple links
+- **Requirement ID**: admin-10
+- **Description**: Restricted insitutional access and multiple download links
+- **Acceptance Criteria**:
+  - Curators can manually attach multiple links for restricted institutional access links
+  - Curators can manually attach multiple links for file downloads, including multiple files with the same or different formats
+  - Curators can batch create multiple links with a CSV upload
+  - Curators can batch delete multiple links with a CSV upload
+
+
+## Asset management
+
+### 11. Manual upload of assets
+- **Requirement ID**: admin-11
+- **Description**: Interface for uploading objects and attaching them to metadata record
+- **Acceptance Criteria**:
+  - Curators can manually upload and attach a dataset or image file for public download
+  - Curatos can manually upload and attach a text file for supplemental metadata views
+  - Curators can manually upload and attach a PM Tile for data previews
+
+### 12. Image derivatives
+- **Requirement ID**: admin-12
+- **Description**: Function to process image files for thumbnail display 
+- **Acceptance Criteria**:
+  - Curators can manually upload an image for thumbnail
+  - Curatos can harvest one or more thumbnails from externally hosted sources.
+
+
 
 
 
 	
-## Functional Requirements: BTAA Geoportal
-	•	
